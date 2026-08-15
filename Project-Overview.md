@@ -65,6 +65,6 @@ No additional repositories are needed for project content.
 
 # Schedule Page
 
-See the [Schedule](<SCHEDULE-WIKI-URL>) page.
+See the [Schedule](https://github.com/cu-ecen-aeld/final-project-DL821at/wiki/Schedule) page.
 
 Project board, grouped by sprint: <PROJECTS-URL>
