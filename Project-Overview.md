@@ -6,7 +6,7 @@ The NAND chip (Winbond W25N01GV, 1Gbit) is managed by the kernel MTD subsystem w
 The root filesystem is read-only, and all log writes go to the UBIFS data partition on the NAND.
 
 Motivation: an e-paper display keeps its image with no power.
-Raw NAND with UBIFS exposes kernel level flash management (bad blocks, wear leveling), unlike SD cards, where the flash management is hidden inside the card's own controller.
+The choice of Raw NAND is intentional. With raw NAND and UBIFS, the Linux kernel itself must handle bad blocks and wear leveling, so I can see and work hands-on with these mechanisms directly. On an SD card, a controller inside the card does all of this and I don't get to control it. 
 
 Block diagram:
 
