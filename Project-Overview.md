@@ -34,6 +34,8 @@ Peripherals:
 # Open Source Projects Used
 
 - Waveshare e-paper example code, used as a reference for the display driver: https://github.com/waveshareteam/e-Paper
+- Waveshare 2.13inch e-Paper HAT wiki, used for wiring and panel documentation: https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual
+- Solomon Systech SSD1680 datasheet, used for the controller command set and refresh behavior
 
 Other than the above, only standard Buildroot packages are used.
 
