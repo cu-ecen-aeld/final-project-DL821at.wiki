@@ -13,3 +13,5 @@ Project board: <https://github.com/users/DL821at/projects/1/views/1>
 Sprint 1 issues: [#1](https://github.com/cu-ecen-aeld/final-project-DL821at/issues/1) [#2](https://github.com/cu-ecen-aeld/final-project-DL821at/issues/2) [#3](https://github.com/cu-ecen-aeld/final-project-DL821at/issues/3)
 
 Sprint 2 issues: [#4](https://github.com/cu-ecen-aeld/final-project-DL821at/issues/4) [#5](https://github.com/cu-ecen-aeld/final-project-DL821at/issues/5) [#6](https://github.com/cu-ecen-aeld/final-project-DL821at/issues/6)
+
+Sprint 3 issues: [#7](https://github.com/cu-ecen-aeld/final-project-DL821at/issues/7) [#8](https://github.com/cu-ecen-aeld/final-project-DL821at/issues/8) [#9](https://github.com/cu-ecen-aeld/final-project-DL821at/issues/9)
