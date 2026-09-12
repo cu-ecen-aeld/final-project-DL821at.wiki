@@ -73,3 +73,7 @@ See the [Schedule](https://github.com/cu-ecen-aeld/final-project-DL821at/wiki/Sc
 Wiring tables and photo: see the [Hardware Wiring](https://github.com/cu-ecen-aeld/final-project-DL821at/wiki/Hardware%E2%80%90Wiring) page.
 
 Project board, grouped by sprint: https://github.com/users/DL821at/projects/1/views/1?groupedBy%5BcolumnId%5D=382616186
+
+# Student Video Demos
+
+* [DL821at Final Project Video](DL821at-Final-Project-Video)
